@@ -2,9 +2,9 @@
   "run_id": "headnotes--2026-11-25--cloud-batch-1000",
   "kind": "headnotes",
   "record_schema": "schemas/headnotes.record.v1.schema.json",
-  "status": "in_progress",
+  "status": "complete",
   "created": "2026-11-25",
-  "completed": null,
+  "completed": "2026-11-26",
   "description": "Headnotes for about 1,000 published federal court of appeals decisions, spread across all 13 circuits and across the years, written by Claude agents in a cloud session from CourtListener text with the pilot's prompt. Supplements the Haiku run of headnotes-circuits-v1.",
   "producer": {
     "model": null,
@@ -29,20 +29,25 @@
     "max_input_bytes": 48000,
     "truncation": "Texts over 48,000 characters of html_with_citations were cut like the Haiku requests: the first 36,000 characters and about the last 12,000. Shorter texts were read whole."
   },
-  "selection": "13 circuits (ca1-ca11, cadc, cafc) x 8 date windows each, one random two-month window per era (1930-1949, 1950-1962, 1963-1972, 1973-1982, 1983-1992, 1993-2002, 2003-2012, 2013-2025; ca11 and cafc 8 eras from 1982), seed 20261125. In each window, published opinions from CourtListener search in date order, about 10 per window, extended by up to three further two-month windows when short. Skipped: the 20 pilot clusters, main opinions under 1,500 characters, and duplicate copies of one decision (same reporter citation; the copy with the higher citeCount was kept). selection.jsonl lists every cluster taken, so other runs can skip them.",
+  "selection": "13 circuits (ca1-ca11, cadc, cafc) x 8 date windows each, one random two-month window per era (1930-1949, 1950-1962, 1963-1972, 1973-1982, 1983-1992, 1993-2002, 2003-2012, 2013-2025; ca11 and cafc 8 eras from 1982), seed 20261125. In each window, published opinions from CourtListener search in date order, about 10 per window, extended by up to three further two-month windows when short. Skipped: the 20 pilot clusters, main opinions under 1,500 characters, and duplicate copies of one decision (same reporter citation; the copy with the higher citeCount was kept). selection.jsonl lists every cluster taken, so other runs can skip them. Windows were run in order until about 1,000 decisions were written: 99 of the 104 drawn windows were used, and the last five (ca4 1966, ca11 2020, cafc 2008, ca10 1981, cadc 1973) were not run. 595 clusters were skipped as short, 195 as duplicate copies, 1 as unreadable and 1 as not an opinion of the court.",
   "counts": {
-    "records": 946,
-    "headnotes": 2957,
+    "records": 1005,
+    "headnotes": 3125,
     "by_status": {
-      "no_holding": 30,
-      "ok": 916
+      "no_holding": 35,
+      "ok": 970
     }
   },
   "compare_with": [
     "headnotes--2026-11-25--cloud-pilot-20",
     "headnotes-circuits-v1 (Haiku run, not yet in this repository)"
   ],
-  "cost": {},
+  "cost": {
+    "tokens_per_decision_approx": 30000,
+    "tokens_total_approx": 30000000,
+    "wall_clock_hours_approx": 5,
+    "note": "Agent tokens across about 99 workers of about 10 decisions each, many spent searching past short entries in older windows. The run paused overnight on a usage limit and resumed the next day."
+  },
   "caveats": [
     "The prompt is the pilot's reconstruction from what the Haiku run's transcript showed, not the text of data/prompts/headnotes.md; where the Haiku agents reported a rule differently, the stricter version was used.",
     "Concept slugs are guesses in the style of the headnotes-v2 taxonomy, which was not available; most will fail a slug check until remapped. Compare topics, not strings.",
@@ -53,6 +58,11 @@
     "CourtListener marks many Federal Appendix (F. App'x) decisions from the Caselaw Access Project as Published, so the selection includes them as the search returned them; they are non-precedential, and their citation field shows F. App'x.",
     "CourtListener holds many decisions twice (Caselaw Access Project and Public.Resource.Org copies). The copy with the higher citeCount was taken; its cluster id may differ from the one in the Starfield graph for the same decision.",
     "producer.model is left null in this repository.",
-    "extra.selection_window is the date window (see selection) a decision was drawn from; extra.notes are the writer's notes on each decision."
+    "extra.selection_window is the date window (see selection) a decision was drawn from; extra.notes are the writer's notes on each decision.",
+    "210 of the 1,005 decisions were cut as long texts (input.truncated true); a holding that falls between the head and the tail was not read, and those headnotes cover only what was read. Cluster 4676550 is the extreme case: its head is background and the court's table of contents and its tail is a dissent, so its headnotes rest on the table-of-contents headings and its notes say it needs review.",
+    "37 records have notes asking for review (for example partly unread texts or uncertain spans); search extra.notes for 'review'.",
+    "Some clusters CourtListener files under one circuit are opinions of another circuit (seen among ca1 clusters); court_id is CourtListener's, and extra.notes says so where the writer noticed.",
+    "Windows aimed at 10 decisions each, but 12 windows wrote 11 to 13; the extras were kept, so some court-and-era cells hold slightly more than others.",
+    "24 records have no reporter citation in CourtListener (citation null)."
   ]
 }
