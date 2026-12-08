@@ -5,7 +5,7 @@
   "status": "in_progress",
   "created": "2026-12-02",
   "completed": null,
-  "description": "Headnotes for a second cloud batch of published federal court of appeals decisions (1,004 so far, paused after the first 1,000; it may grow later), spread across all 13 circuits and the years, written by Claude agents in a cloud session from CourtListener text with the pilot's prompt. Continues headnotes--2026-11-25--cloud-batch-1000 with a leaner selection.",
+  "description": "Headnotes for a second cloud batch of published federal court of appeals decisions (1,995 so far; it is growing toward 10,000 decisions across the cloud runs), spread across all 13 circuits and the years, written by Claude agents in a cloud session from CourtListener text with the pilot's prompt. Continues headnotes--2026-11-25--cloud-batch-1000 with a leaner selection.",
   "producer": {
     "model": null,
     "method": "Claude agents in a cloud session (about 8 workers in parallel, each taking one court and date window of about 20 decisions), reading each opinion through the CourtListener API; not the Message Batches API.",
@@ -31,11 +31,11 @@
   },
   "selection": "13 circuits (ca1-ca11, cadc, cafc). Each court's years are cut into 12-month slots that avoid every date range the first cloud batch searched; each window is a random 3-month span inside one slot (extendable to the slot's end), and windows are taken in an order that rotates through courts and eight eras per court (ca11 from 1981, cafc from 1982), seed 20261202, so any prefix is balanced. In each window, published opinions from CourtListener search in date order, about 20 per window. Windows starting before 2020 search only decisions cited at least twice (cited_gt=2), which drops one-line table decisions before any reading; later windows are screened by the opening text instead. Skipped before reading: the 20 pilot clusters, every cluster the first cloud batch took or skipped, and duplicate copies of one decision (same reporter citation, date and parties; the copy with the higher citeCount kept). Skipped after reading: main opinions under 1,500 characters. selection.jsonl lists every cluster taken.",
   "counts": {
-    "records": 1004,
-    "headnotes": 3216,
+    "records": 1995,
+    "headnotes": 6485,
     "by_status": {
-      "no_holding": 13,
-      "ok": 991
+      "no_holding": 21,
+      "ok": 1974
     }
   },
   "compare_with": [
@@ -55,6 +55,7 @@
     "CourtListener marks many Federal Appendix (F. App'x) decisions from the Caselaw Access Project as Published, so the selection includes them as the search returned them; they are non-precedential, and their citation field shows F. App'x.",
     "CourtListener holds many decisions twice (Caselaw Access Project and Public.Resource.Org copies). The copy with the higher citeCount was taken; its cluster id may differ from the one in the Starfield graph for the same decision.",
     "producer.model is left null in this repository.",
-    "extra.selection_window is the date window (see selection) a decision was drawn from; extra.notes are the writer's notes on each decision."
+    "extra.selection_window is the date window (see selection) a decision was drawn from; extra.notes are the writer's notes on each decision.",
+    "Cluster 8442123 (779 F.3d 167) is captioned United States v. Ortiz in CourtListener, but the text it serves is Matthews v. City of New York; the record follows the text."
   ]
 }
