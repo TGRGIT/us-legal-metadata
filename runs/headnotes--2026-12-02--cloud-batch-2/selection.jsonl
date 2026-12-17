@@ -1112,7 +1112,9 @@
 {"courtlistener_cluster_id": 301235, "courtlistener_opinion_id": 301235, "court_id": "ca1", "date_filed": "1972-01-11"}
 {"courtlistener_cluster_id": 301240, "courtlistener_opinion_id": 301240, "court_id": "ca1", "date_filed": "1972-01-10"}
 {"courtlistener_cluster_id": 301288, "courtlistener_opinion_id": 301288, "court_id": "ca1", "date_filed": "1972-01-04"}
+{"courtlistener_cluster_id": 301318, "courtlistener_opinion_id": 301318, "court_id": "ca8", "date_filed": "1972-02-17"}
 {"courtlistener_cluster_id": 301353, "courtlistener_opinion_id": 301353, "court_id": "ca8", "date_filed": "1972-02-01"}
+{"courtlistener_cluster_id": 301357, "courtlistener_opinion_id": 301357, "court_id": "ca8", "date_filed": "1972-02-16"}
 {"courtlistener_cluster_id": 301360, "courtlistener_opinion_id": 9457826, "court_id": "ca8", "date_filed": "1972-02-11"}
 {"courtlistener_cluster_id": 301373, "courtlistener_opinion_id": 301373, "court_id": "ca8", "date_filed": "1972-02-09"}
 {"courtlistener_cluster_id": 301377, "courtlistener_opinion_id": 301377, "court_id": "ca8", "date_filed": "1972-02-10"}
@@ -1121,6 +1123,7 @@
 {"courtlistener_cluster_id": 301408, "courtlistener_opinion_id": 301408, "court_id": "ca8", "date_filed": "1972-02-10"}
 {"courtlistener_cluster_id": 301425, "courtlistener_opinion_id": 301425, "court_id": "ca8", "date_filed": "1972-02-04"}
 {"courtlistener_cluster_id": 301576, "courtlistener_opinion_id": 301576, "court_id": "ca8", "date_filed": "1972-02-09"}
+{"courtlistener_cluster_id": 301582, "courtlistener_opinion_id": 301582, "court_id": "ca8", "date_filed": "1972-02-17"}
 {"courtlistener_cluster_id": 301583, "courtlistener_opinion_id": 301583, "court_id": "ca8", "date_filed": "1972-02-01"}
 {"courtlistener_cluster_id": 301823, "courtlistener_opinion_id": 9457875, "court_id": "ca2", "date_filed": "1972-03-02"}
 {"courtlistener_cluster_id": 301829, "courtlistener_opinion_id": 301829, "court_id": "ca2", "date_filed": "1972-03-07"}
@@ -1406,6 +1409,7 @@
 {"courtlistener_cluster_id": 412746, "courtlistener_opinion_id": 412746, "court_id": "ca8", "date_filed": "1983-01-07"}
 {"courtlistener_cluster_id": 412749, "courtlistener_opinion_id": 412749, "court_id": "ca8", "date_filed": "1983-01-12"}
 {"courtlistener_cluster_id": 413130, "courtlistener_opinion_id": 413130, "court_id": "ca2", "date_filed": "1983-01-07"}
+{"courtlistener_cluster_id": 413131, "courtlistener_opinion_id": 413131, "court_id": "ca2", "date_filed": "1983-01-12"}
 {"courtlistener_cluster_id": 413175, "courtlistener_opinion_id": 413175, "court_id": "ca8", "date_filed": "1983-01-10"}
 {"courtlistener_cluster_id": 413295, "courtlistener_opinion_id": 413295, "court_id": "cafc", "date_filed": "1982-11-22"}
 {"courtlistener_cluster_id": 413296, "courtlistener_opinion_id": 413296, "court_id": "cafc", "date_filed": "1982-12-10"}
@@ -1414,12 +1418,19 @@
 {"courtlistener_cluster_id": 413310, "courtlistener_opinion_id": 413310, "court_id": "ca2", "date_filed": "1983-01-06"}
 {"courtlistener_cluster_id": 413311, "courtlistener_opinion_id": 413311, "court_id": "ca2", "date_filed": "1983-01-06"}
 {"courtlistener_cluster_id": 413312, "courtlistener_opinion_id": 413312, "court_id": "ca2", "date_filed": "1983-01-07"}
+{"courtlistener_cluster_id": 413313, "courtlistener_opinion_id": 413313, "court_id": "ca2", "date_filed": "1983-01-11"}
 {"courtlistener_cluster_id": 413314, "courtlistener_opinion_id": 413314, "court_id": "ca2", "date_filed": "1983-01-11"}
+{"courtlistener_cluster_id": 413315, "courtlistener_opinion_id": 413315, "court_id": "ca2", "date_filed": "1983-01-12"}
 {"courtlistener_cluster_id": 413345, "courtlistener_opinion_id": 413345, "court_id": "ca8", "date_filed": "1983-01-12"}
 {"courtlistener_cluster_id": 413346, "courtlistener_opinion_id": 413346, "court_id": "ca8", "date_filed": "1983-01-12"}
 {"courtlistener_cluster_id": 413386, "courtlistener_opinion_id": 413386, "court_id": "ca2", "date_filed": "1983-01-05"}
+{"courtlistener_cluster_id": 413387, "courtlistener_opinion_id": 413387, "court_id": "ca2", "date_filed": "1983-01-12"}
+{"courtlistener_cluster_id": 413388, "courtlistener_opinion_id": 413388, "court_id": "ca2", "date_filed": "1983-01-13"}
 {"courtlistener_cluster_id": 413441, "courtlistener_opinion_id": 413441, "court_id": "ca8", "date_filed": "1983-01-06"}
 {"courtlistener_cluster_id": 413495, "courtlistener_opinion_id": 413495, "court_id": "cafc", "date_filed": "1982-12-15"}
+{"courtlistener_cluster_id": 414048, "courtlistener_opinion_id": 414048, "court_id": "ca2", "date_filed": "1983-01-13"}
+{"courtlistener_cluster_id": 414049, "courtlistener_opinion_id": 414049, "court_id": "ca2", "date_filed": "1983-01-14"}
+{"courtlistener_cluster_id": 414527, "courtlistener_opinion_id": 9470339, "court_id": "ca2", "date_filed": "1983-01-12"}
 {"courtlistener_cluster_id": 424766, "courtlistener_opinion_id": 9471164, "court_id": "ca11", "date_filed": "1983-12-02"}
 {"courtlistener_cluster_id": 427094, "courtlistener_opinion_id": 427094, "court_id": "ca11", "date_filed": "1983-12-02"}
 {"courtlistener_cluster_id": 427095, "courtlistener_opinion_id": 427095, "court_id": "ca11", "date_filed": "1983-12-02"}
@@ -2531,8 +2542,10 @@
 {"courtlistener_cluster_id": 1478688, "courtlistener_opinion_id": 1478688, "court_id": "ca1", "date_filed": "1946-03-15"}
 {"courtlistener_cluster_id": 1478711, "courtlistener_opinion_id": 1478711, "court_id": "ca1", "date_filed": "1946-03-14"}
 {"courtlistener_cluster_id": 1479082, "courtlistener_opinion_id": 1479082, "court_id": "ca6", "date_filed": "1936-05-13"}
+{"courtlistener_cluster_id": 1479092, "courtlistener_opinion_id": 1479092, "court_id": "cadc", "date_filed": "1936-03-23"}
 {"courtlistener_cluster_id": 1479133, "courtlistener_opinion_id": 1479133, "court_id": "ca6", "date_filed": "1936-04-16"}
 {"courtlistener_cluster_id": 1479141, "courtlistener_opinion_id": 1479141, "court_id": "ca6", "date_filed": "1936-04-07"}
+{"courtlistener_cluster_id": 1479166, "courtlistener_opinion_id": 1479166, "court_id": "cadc", "date_filed": "1936-03-23"}
 {"courtlistener_cluster_id": 1479212, "courtlistener_opinion_id": 1479212, "court_id": "ca6", "date_filed": "1936-05-08"}
 {"courtlistener_cluster_id": 1479221, "courtlistener_opinion_id": 1479221, "court_id": "cadc", "date_filed": "1936-03-02"}
 {"courtlistener_cluster_id": 1479235, "courtlistener_opinion_id": 1479235, "court_id": "cadc", "date_filed": "1936-04-06"}
@@ -2573,6 +2586,7 @@
 {"courtlistener_cluster_id": 1482975, "courtlistener_opinion_id": 1482975, "court_id": "ca10", "date_filed": "1939-05-04"}
 {"courtlistener_cluster_id": 1483007, "courtlistener_opinion_id": 1483007, "court_id": "ca10", "date_filed": "1939-04-03"}
 {"courtlistener_cluster_id": 1483024, "courtlistener_opinion_id": 1483024, "court_id": "ca7", "date_filed": "1939-02-25"}
+{"courtlistener_cluster_id": 1483279, "courtlistener_opinion_id": 9638090, "court_id": "ca1", "date_filed": "1946-07-19"}
 {"courtlistener_cluster_id": 1483387, "courtlistener_opinion_id": 9638112, "court_id": "cadc", "date_filed": "1942-04-15"}
 {"courtlistener_cluster_id": 1483393, "courtlistener_opinion_id": 9638114, "court_id": "ca4", "date_filed": "1942-06-15"}
 {"courtlistener_cluster_id": 1484504, "courtlistener_opinion_id": 1484504, "court_id": "ca9", "date_filed": "1944-03-16"}
@@ -2591,6 +2605,7 @@
 {"courtlistener_cluster_id": 1488322, "courtlistener_opinion_id": 1488322, "court_id": "ca1", "date_filed": "1933-06-15"}
 {"courtlistener_cluster_id": 1489479, "courtlistener_opinion_id": 1489479, "court_id": "ca6", "date_filed": "1936-05-12"}
 {"courtlistener_cluster_id": 1489529, "courtlistener_opinion_id": 1489529, "court_id": "ca6", "date_filed": "1936-06-02"}
+{"courtlistener_cluster_id": 1489625, "courtlistener_opinion_id": 1489625, "court_id": "cadc", "date_filed": "1936-04-06"}
 {"courtlistener_cluster_id": 1489735, "courtlistener_opinion_id": 1489735, "court_id": "ca6", "date_filed": "1936-06-04"}
 {"courtlistener_cluster_id": 1490495, "courtlistener_opinion_id": 1490495, "court_id": "ca8", "date_filed": "1941-06-05"}
 {"courtlistener_cluster_id": 1490656, "courtlistener_opinion_id": 1490656, "court_id": "ca8", "date_filed": "1941-05-02"}
@@ -2830,6 +2845,7 @@
 {"courtlistener_cluster_id": 1546758, "courtlistener_opinion_id": 1546758, "court_id": "ca5", "date_filed": "1930-02-10"}
 {"courtlistener_cluster_id": 1547952, "courtlistener_opinion_id": 1547952, "court_id": "ca1", "date_filed": "1946-06-20"}
 {"courtlistener_cluster_id": 1548036, "courtlistener_opinion_id": 1548036, "court_id": "ca1", "date_filed": "1946-06-13"}
+{"courtlistener_cluster_id": 1548072, "courtlistener_opinion_id": 1548072, "court_id": "ca1", "date_filed": "1946-06-28"}
 {"courtlistener_cluster_id": 1548112, "courtlistener_opinion_id": 1548112, "court_id": "ca1", "date_filed": "1946-06-12"}
 {"courtlistener_cluster_id": 1548125, "courtlistener_opinion_id": 1548125, "court_id": "ca1", "date_filed": "1946-06-28"}
 {"courtlistener_cluster_id": 1548178, "courtlistener_opinion_id": 9651288, "court_id": "ca10", "date_filed": "1947-05-12"}
@@ -3582,7 +3598,9 @@
 {"courtlistener_cluster_id": 6993845, "courtlistener_opinion_id": 6892523, "court_id": "ca1", "date_filed": "1946-05-13"}
 {"courtlistener_cluster_id": 6993869, "courtlistener_opinion_id": 6892547, "court_id": "ca1", "date_filed": "1946-05-20"}
 {"courtlistener_cluster_id": 6994020, "courtlistener_opinion_id": 6892703, "court_id": "ca1", "date_filed": "1946-06-12"}
+{"courtlistener_cluster_id": 6994167, "courtlistener_opinion_id": 6892861, "court_id": "ca1", "date_filed": "1946-07-24"}
 {"courtlistener_cluster_id": 6994284, "courtlistener_opinion_id": 6892985, "court_id": "ca1", "date_filed": "1946-06-28"}
+{"courtlistener_cluster_id": 6994458, "courtlistener_opinion_id": 6893165, "court_id": "ca1", "date_filed": "1946-07-24"}
 {"courtlistener_cluster_id": 6996110, "courtlistener_opinion_id": 6894908, "court_id": "cadc", "date_filed": "1947-02-10"}
 {"courtlistener_cluster_id": 6996243, "courtlistener_opinion_id": 6895057, "court_id": "cadc", "date_filed": "1947-02-10"}
 {"courtlistener_cluster_id": 6996467, "courtlistener_opinion_id": 6895311, "court_id": "ca6", "date_filed": "1947-03-24"}
@@ -3874,7 +3892,11 @@
 {"courtlistener_cluster_id": 10290949, "courtlistener_opinion_id": 11688089, "court_id": "cafc", "date_filed": "2024-12-10"}
 {"courtlistener_cluster_id": 10291045, "courtlistener_opinion_id": 11660385, "court_id": "cafc", "date_filed": "2024-12-10"}
 {"courtlistener_cluster_id": 10292544, "courtlistener_opinion_id": 11647628, "court_id": "cafc", "date_filed": "2024-12-13"}
+{"courtlistener_cluster_id": 10293032, "courtlistener_opinion_id": 11650046, "court_id": "cafc", "date_filed": "2024-12-16"}
+{"courtlistener_cluster_id": 10293034, "courtlistener_opinion_id": 11648879, "court_id": "cafc", "date_filed": "2024-12-16"}
+{"courtlistener_cluster_id": 10293067, "courtlistener_opinion_id": 11689708, "court_id": "cafc", "date_filed": "2024-12-16"}
 {"courtlistener_cluster_id": 10293068, "courtlistener_opinion_id": 11688943, "court_id": "cafc", "date_filed": "2024-12-16"}
+{"courtlistener_cluster_id": 10293569, "courtlistener_opinion_id": 11627895, "court_id": "cafc", "date_filed": "2024-12-17"}
 {"courtlistener_cluster_id": 10802391, "courtlistener_opinion_id": 11661252, "court_id": "ca10", "date_filed": "2026-03-02"}
 {"courtlistener_cluster_id": 10803096, "courtlistener_opinion_id": 11864812, "court_id": "ca10", "date_filed": "2026-03-03"}
 {"courtlistener_cluster_id": 10803097, "courtlistener_opinion_id": 11667308, "court_id": "ca10", "date_filed": "2026-03-03"}
