@@ -1,0 +1,50 @@
+{
+  "run_id": "headnotes--2026-12-19--scotus-sonnet-agents",
+  "kind": "headnotes",
+  "record_schema": "schemas/headnotes.record.v1.schema.json",
+  "status": "in_progress",
+  "created": "2026-12-02",
+  "completed": null,
+  "description": "Headnotes and concept tags for 23,097 Supreme Court of the United States decisions, most cited first, written by Claude Sonnet 5.5 subagents (about 10 decisions per agent) standing in for the Message Batches API, from the Starfield graph's text of each decision's lead opinion.",
+  "producer": {
+    "model": "claude-sonnet-5-5",
+    "method": "Claude Code subagents (Sonnet 5.5), each answering a list of 10 request files with the headnotes-v2 prompt and writing one JSON answer per request; every answer was then checked against the answer schema, the 681-slug taxonomy and the request's paragraph numbers by a validator the agents never ran themselves. Not the Message Batches API. In Starfield's database the model is recorded as claude-sonnet-5-5-agent, method agent_pilot.",
+    "params": {}
+  },
+  "prompt": {
+    "file": "prompt.md",
+    "sha256": "7fd30823322263ecaf5421688cea1780178f646717b89f95a8a01dc99a8833a8",
+    "version": "headnotes-v2",
+    "verbatim": true
+  },
+  "taxonomy": {
+    "name": "headnotes-v2",
+    "slug_count": 681,
+    "verified": true
+  },
+  "request_set": "headnotes-v2",
+  "input": {
+    "source": "Starfield's graph.opinion_text for each decision's lead opinion (CourtListener text), with separate opinions cut where they begin; the user message holds a header line with the case name, citation and year and then the text in numbered paragraphs.",
+    "paragraph_numbering": "[N] paragraph numbers of the request as built by Starfield (build.py over graph.opinion_text), counted from 1 through the whole opinion; a long opinion was shortened and a line in the request said which paragraphs were left out, so a headnote cites only paragraphs the agent saw. input.paragraph_count is the number of paragraphs sent.",
+    "max_input_bytes": null,
+    "truncation": "Long opinions were shortened by the request builder before sending; the request said which paragraphs were left out. A few decisions whose holding fell in the cut part have headnotes covering only what was sent."
+  },
+  "selection": "Argued decisions of the Supreme Court with an SCDB id and an opinion of the court of at least the builder's minimum text length, taken most-cited first from Starfield's request set for headnotes-v2 (never a dissent or concurrence alone; a decision that CourtListener holds twice was requested once). 23,097 of the roughly 26,000 requests answered so far; the rest of the queue is unanswered. Not included: us-legal-metadata's circuit runs overlap nothing here.",
+  "counts": {
+    "records": 23097,
+    "headnotes": 51332,
+    "by_status": {
+      "ok": 23097
+    }
+  },
+  "caveats": [
+    "case_name and date_filed are CourtListener's (opinion-clusters 2026-09-30); citation is the lead U.S. Reports citation Starfield put in the request header, null for 38 decisions whose header was not kept.",
+    "status is ok for every record. Some decisions have no real holding (a one-line dismissal, a decree, an order, or an opinion whose request held only counsel's argument); the agent wrote one headnote saying so, sometimes with no slug. They are not marked no_holding here.",
+    "Many slugs are loose fits: the taxonomy has no close slug for nineteenth-century municipal bonds, public-land law or agency law, so agents used the nearest topic or an empty list. Treat the tags as hints.",
+    "Agents did not run the validator and sometimes misnamed an answer file or used a slug outside the taxonomy; every answer here passed the validator (schema, slugs, paragraph numbers inside the request), and misnamed files were renamed after checking their text against the request. A few answers were edited by hand after a check (for example one sentence in the answer for Toyota Motor Mfg. v. Williams that the opinion does not contain).",
+    "Weak decisions flagged by agents, by rank in Starfield's most-cited-first request order (not cluster ids): rank 10436 (case title and text disagree in the request), 13829 (no holding), 12561 (says twenty years; the opinion says twenty-five), 14721 and 15708 (criminal-appellate-procedure on a civil point), 16099 and 15547 (loose tags). input.paragraph_count is the highest paragraph number sent, since a long opinion was shortened but kept its original numbers.",
+    "The headnotes are machine-written paraphrases of the Court's statements and are not authoritative; check the opinion.",
+    "The run is in_progress: about 3,000 requests remain unanswered and may be added."
+  ],
+  "compare_with": []
+}
