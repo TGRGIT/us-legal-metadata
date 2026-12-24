@@ -15,6 +15,9 @@ for f in glob.glob(run + "/records/*/*.jsonl"):
     with open(f) as fh:
         for l in fh:
             have[json.loads(l)["courtlistener_cluster_id"]] = 1
+for f in glob.glob("exclude/*.jsonl"):
+    with open(f) as fh:
+        have.update((json.loads(l)["courtlistener_cluster_id"], 1) for l in fh)
 new, bad = {}, collections.Counter()
 for f in sorted(glob.glob(work + "/ans/*.jsonl")):
     for l in open(f):

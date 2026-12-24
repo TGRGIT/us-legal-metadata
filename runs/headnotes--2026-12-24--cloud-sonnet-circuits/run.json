@@ -29,12 +29,12 @@
     "max_input_bytes": 48000,
     "truncation": "A text over 48,000 bytes keeps whole paragraphs from the first 36,000 and last 12,000 bytes; the request says which were left out."
   },
-  "selection": "tools/select_decisions.py: Published decisions of ca1-ca11, cadc and cafc cited at least twice, most cited first, skipping every cluster any earlier run holds or lists and duplicate copies of one decision.",
+  "selection": "tools/select_decisions.py: Published decisions of ca1-ca11, cadc and cafc cited at least twice, most cited first, skipping every cluster any earlier run holds or lists and duplicate copies of one decision. Also skips every decision in exclude/*.jsonl (already headnoted or requested in Starfield's production database).",
   "counts": {
-    "records": 71,
-    "headnotes": 233,
+    "records": 68,
+    "headnotes": 223,
     "by_status": {
-      "ok": 71
+      "ok": 68
     }
   },
   "compare_with": [
@@ -43,7 +43,7 @@
   ],
   "cost": {},
   "caveats": [
-    "NOT CHECKED against the Starfield production database: some of these decisions may already have headnotes there. Do not load this run until it has been compared and overlaps removed.",
+    "Checked 2026-12-24 against the Starfield production database: every decision with a circuit headnote or headnote request there (exclude/starfield-prod-circuit.jsonl) is left out of this run.",
     "producer.model is left null in this repository.",
     "Starfield's own circuit pilot answers (in its database) are not in this repository, so some decisions may have headnotes there too.",
     "Separate opinions are not cut from combined texts; the prompt tells the writer to ignore them.",

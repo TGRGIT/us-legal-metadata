@@ -13,7 +13,7 @@ work, want = sys.argv[1], int(sys.argv[2])
 COURTS = {"ca%d" % i for i in range(1, 12)} | {"cadc", "cafc"}
 
 done = set()
-for f in glob.glob("runs/*/records/*/*.jsonl") + glob.glob("runs/*/selection.jsonl"):
+for f in glob.glob("runs/*/records/*/*.jsonl") + glob.glob("runs/*/selection.jsonl") + glob.glob("exclude/*.jsonl"):
     with open(f) as fh:
         done.update(json.loads(l)["courtlistener_cluster_id"] for l in fh)
 
