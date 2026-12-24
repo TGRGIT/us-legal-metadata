@@ -31,9 +31,11 @@
   },
   "selection": "tools/select_decisions.py: Published decisions of ca1-ca11, cadc and cafc cited at least twice, most cited first, skipping every cluster any earlier run holds or lists and duplicate copies of one decision.",
   "counts": {
-    "records": 0,
-    "headnotes": 0,
-    "by_status": {}
+    "records": 71,
+    "headnotes": 233,
+    "by_status": {
+      "ok": 71
+    }
   },
   "compare_with": [
     "headnotes--2026-12-02--cloud-batch-2",
@@ -41,6 +43,7 @@
   ],
   "cost": {},
   "caveats": [
+    "NOT CHECKED against the Starfield production database: some of these decisions may already have headnotes there. Do not load this run until it has been compared and overlaps removed.",
     "producer.model is left null in this repository.",
     "Starfield's own circuit pilot answers (in its database) are not in this repository, so some decisions may have headnotes there too.",
     "Separate opinions are not cut from combined texts; the prompt tells the writer to ignore them.",
