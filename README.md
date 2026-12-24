@@ -85,7 +85,7 @@ Each line of `records/<court_id>/<yyyy>.jsonl`, in full in
 | [headnotes--2026-11-25--cloud-batch-1000](runs/headnotes--2026-11-25--cloud-batch-1000/run.json) | 1,005 | 3,125 | complete | About 1,000 decisions across all 13 circuits and the years, same prompt as the pilot, long texts cut like the Haiku requests. `selection.jsonl` lists the clusters taken. Read its caveats. |
 | [headnotes--2026-12-02--cloud-batch-2](runs/headnotes--2026-12-02--cloud-batch-2/run.json) | see run.json | see run.json | in progress | A second cloud batch, 3,924 decisions so far across all 13 circuits and the years, same prompt; none overlap the first batch or the pilot. Before 2020 it takes only decisions cited at least twice. `selection.jsonl` lists the clusters taken. Read its caveats. |
 | [headnotes--2026-12-19--scotus-sonnet-agents](runs/headnotes--2026-12-19--scotus-sonnet-agents/run.json) | 23,097 | 51,332 | in progress | Supreme Court decisions, most cited first, by Sonnet 5.5 subagents with the verbatim headnotes-v2 prompt and its 681-slug taxonomy (`taxonomies/headnotes-v2.txt`, verified). Read its caveats. |
-| [headnotes--2026-12-24--cloud-sonnet-circuits](runs/headnotes--2026-12-24--cloud-sonnet-circuits/run.json) | 199 | 671 | in progress | Published circuit decisions not in the earlier runs, most cited first, by Sonnet subagents from CourtListener bulk data, with the headnotes-circuits instructions and verified slugs. |
+| [headnotes--2026-12-24--cloud-sonnet-circuits](runs/headnotes--2026-12-24--cloud-sonnet-circuits/run.json) | 372 | 1,245 | in progress | Published circuit decisions not in the earlier runs, most cited first, by Sonnet subagents from CourtListener bulk data, with the headnotes-circuits instructions and verified slugs. |
 
 ## Adding a run
 
