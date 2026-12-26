@@ -2,10 +2,10 @@
   "run_id": "headnotes--2026-12-02--cloud-batch-2",
   "kind": "headnotes",
   "record_schema": "schemas/headnotes.record.v1.schema.json",
-  "status": "in_progress",
+  "status": "complete",
   "created": "2026-12-02",
-  "completed": null,
-  "description": "Headnotes for a second cloud batch of published federal court of appeals decisions (9,014 so far; it is growing toward 10,000 decisions across the cloud runs), spread across all 13 circuits and the years, written by Claude agents in a cloud session from CourtListener text with the pilot's prompt. Continues headnotes--2026-11-25--cloud-batch-1000 with a leaner selection.",
+  "completed": "2026-12-26",
+  "description": "Headnotes for a second cloud batch of published federal court of appeals decisions (9,014 decisions; with the first cloud batch's 1,005 that makes 10,019), spread across all 13 circuits and the years, written by Claude agents in a cloud session from CourtListener text with the pilot's prompt. Continues headnotes--2026-11-25--cloud-batch-1000 with a leaner selection.",
   "producer": {
     "model": null,
     "method": "Claude agents in a cloud session (about 8 workers in parallel, each taking one court and date window of about 20 decisions), reading each opinion through the CourtListener API; not the Message Batches API.",
@@ -57,6 +57,6 @@
     "producer.model is left null in this repository.",
     "extra.selection_window is the date window (see selection) a decision was drawn from; extra.notes are the writer's notes on each decision.",
     "Cluster 8442123 (779 F.3d 167) is captioned United States v. Ortiz in CourtListener, but the text it serves is Matthews v. City of New York; the record follows the text.",
-    "Some decisions CourtListener files under one circuit serve another circuit's text. court_id follows CourtListener, and the writer's note on the record says which court the text shows. Seen in clusters 240975, 241218, 263328, 287047, 287745, 288334, 409630, 410249, 410250, 533561, 662435, 662436, 683190, 684371, 687363, 294419, 294697, 294991, 372538, 374362, 374824, 374826, 375507, 776534, 776547 and 776630."
+    "Some decisions CourtListener files under one circuit serve another circuit's text. court_id follows CourtListener, and the writer's note on the record says which court the text shows. Seen in 60 clusters: 228866, 229238, 229271, 240975, 241218, 244180, 244607, 244850, 247335, 247624, 247697, 260005, 260711, 263328, 263501, 287047, 287745, 288334, 294419, 294697, 294991, 314866, 333185, 372538, 374362, 374824, 374826, 375507, 409630, 410249, 410250, 463505, 463775, 464721, 464732, 533561, 658132, 662435, 662436, 681611, 683190, 683550, 684371, 686493, 687363, 712297, 727220, 729648, 729742, 732446, 733424, 751690, 751742, 752144, 761524, 776534, 776547, 776630, 785152 and 789929."
   ]
 }
