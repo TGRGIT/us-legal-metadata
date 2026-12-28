@@ -31,11 +31,11 @@
   },
   "selection": "tools/select_decisions.py for 21,000 decisions on 2026-12-28, first 15,000 dropped (offset 15000: they are left to headnotes--2026-12-24--cloud-sonnet-circuits), then in that order as packed by tools/pack_requests.py. selection.jsonl lists every decision taken, with its rank. Same filters as that run: Published decisions of ca1-ca11, cadc and cafc cited at least twice, no cluster any run or exclude/*.jsonl holds, no duplicate copies.",
   "counts": {
-    "records": 1872,
-    "headnotes": 7300,
+    "records": 2380,
+    "headnotes": 9338,
     "by_status": {
-      "no_holding": 3,
-      "ok": 1869
+      "no_holding": 4,
+      "ok": 2376
     }
   },
   "compare_with": [
