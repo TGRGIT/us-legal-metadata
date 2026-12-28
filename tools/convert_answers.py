@@ -1,7 +1,7 @@
 """Turn the writers' plain-text answers (<work>/raw/*.txt) into the JSONL ingest.py reads (<work>/ans/). Prints counts and problems."""
 import sys,re,glob,json,os
 work=sys.argv[1]; os.makedirs(work+"/ans",exist_ok=True)
-L=re.compile(r"^(\d+)(?:-(\d+))? +(\S.*?|-)? *\| *(.+)$")
+L=re.compile(r"^(\d+)(?:-(\d+))?(?:, ?\d+(?:-\d+)?)* +(\S.*?|-)? *\| *(.+)$")
 tot=badl=miss=stray=0; why=[]
 for f in sorted(glob.glob(work+"/raw/*.txt")):
     n=os.path.basename(f)[:-4]; ids=set(open(f"{work}/packs/{n}.ids").read().split())
@@ -18,7 +18,8 @@ for f in sorted(glob.glob(work+"/raw/*.txt")):
         m=L.match(l)
         if not m: badl+=1; bad.add(cur); why.append(n+": "+l[:50]); continue
         a,b,s,t=m.groups()
-        out[cur]["headnotes"].append({"text":t.strip(),"concept_slugs":[x for x in re.split(r"[ ,]+",s or "") if x and x!="-"],"first_paragraph":int(a),"last_paragraph":int(b or a)})
+        if s and "social-security-disability" in s: s=s.replace("credibility-in-immigration","-")  # a recurring slip
+        out[cur]["headnotes"].append({"text":t.strip(),"concept_slugs":[x for x in re.split(r"[ ,]+",s or "") if x.strip("-")],"first_paragraph":int(a),"last_paragraph":int(b or a)})
     good=[v for k,v in out.items() if k not in bad]
     open(f"{work}/ans/{n}.jsonl","w").writelines(json.dumps(v)+"\n" for v in good)
     tot+=len(good); miss+=len(ids)-len(good)
