@@ -1,0 +1,51 @@
+{
+  "run_id": "headnotes--2026-12-28--cloud-circuits-packs",
+  "kind": "headnotes",
+  "record_schema": "schemas/headnotes.record.v1.schema.json",
+  "status": "in_progress",
+  "created": "2026-12-28",
+  "completed": null,
+  "description": "Published circuit decisions past the first 15,000 of the most-cited queue, written from CourtListener bulk data by subagents that each read one pack of many decisions; headnotes-circuits-v3 instructions with a shortened taxonomy outline, verified slugs.",
+  "producer": {
+    "model": null,
+    "method": "Claude Code subagents, each reading one pack (the prompt, then many decisions) in one call and writing one plain-text answers file; tools/convert_answers.py and tools/ingest_packs.py turn it into records and check form, slugs and paragraph numbers. Not the Message Batches API.",
+    "params": {}
+  },
+  "prompt": {
+    "file": "prompt.md",
+    "sha256": "622b457066a1776f1f89bb78ec02f02bd632f2da7065550dae177f565d7399d2",
+    "version": "headnotes-circuits-v3",
+    "verbatim": true
+  },
+  "taxonomy": {
+    "name": "headnotes-v2",
+    "slug_count": 681,
+    "verified": true
+  },
+  "request_set": "headnotes-circuits-v3",
+  "input": {
+    "source": "CourtListener bulk data of 2026-09-30, the lead or combined opinion's html_with_citations (or the next text field it has).",
+    "paragraph_numbering": "[N] paragraphs as tools/build_requests.py splits the text at HTML block elements (blank lines in plain text). Not Starfield's build.py numbering; anchors give each cited paragraph's first words.",
+    "max_input_bytes": 48000,
+    "truncation": "A text over 48,000 bytes keeps whole paragraphs from the first 36,000 and last 12,000 bytes; the request says which were left out."
+  },
+  "selection": "tools/select_decisions.py for 21,000 decisions on 2026-12-28, first 15,000 dropped (offset 15000: they are left to headnotes--2026-12-24--cloud-sonnet-circuits), then in that order as packed by tools/pack_requests.py. selection.jsonl lists every decision taken, with its rank. Same filters as that run: Published decisions of ca1-ca11, cadc and cafc cited at least twice, no cluster any run or exclude/*.jsonl holds, no duplicate copies.",
+  "counts": {
+    "records": 84,
+    "headnotes": 327,
+    "by_status": {
+      "ok": 84
+    }
+  },
+  "compare_with": [
+    "headnotes--2026-12-24--cloud-sonnet-circuits"
+  ],
+  "cost": {},
+  "caveats": [
+    "producer.model is left null in this repository.",
+    "The instructions are those of headnotes-circuits-v2, reworded for many decisions in one file and a plain-text answer; the taxonomy is the same 681 slugs as an indented outline without repeated paths.",
+    "Each writer saw many decisions at once, so a headnote could in principle borrow from a neighbouring decision; a sample is checked by hand.",
+    "Separate opinions are not cut from combined texts; the prompt tells the writer to ignore them.",
+    "The headnotes are machine-written paraphrases and are not authoritative; check the opinion."
+  ]
+}
