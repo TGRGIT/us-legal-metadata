@@ -19,6 +19,7 @@ for f in glob.glob(run + "/records/*/*.jsonl"):
 for f in glob.glob("runs/*/records/*/*.jsonl") + glob.glob("exclude/*.jsonl"):
     with open(f) as fh:
         have.update((json.loads(l)["courtlistener_cluster_id"], 1) for l in fh)
+retry = []
 new, bad, unknown = {}, collections.Counter(), collections.Counter()
 for f in sorted(glob.glob(work + "/ans/*.jsonl")):
     for l in open(f):
@@ -35,6 +36,11 @@ for f in sorted(glob.glob(work + "/ans/*.jsonl")):
                 s = list(dict.fromkeys(x for x in h["concept_slugs"] if x in slugs))[:3]
                 unknown.update(x for x in h["concept_slugs"] if x not in slugs)
                 x, y = h["first_paragraph"], h["last_paragraph"]
+                # a paragraph that was only a citation is not in the trimmed text: step to the next kept one inside the range
+                if x not in ok:
+                    x = next((i for i in range(x + 1, x + 3) if i in ok), x)
+                if y not in ok:
+                    y = next((i for i in range(y - 1, y - 3, -1) if i in ok), y)
                 assert x in ok and y in ok and x <= y, "paragraph"
                 assert h["text"].strip() and len(h["text"].split()) <= 80, "text"
                 hs.append({"text": h["text"].strip(), "concept_slugs": s, "first_paragraph": x, "last_paragraph": y,
@@ -45,6 +51,9 @@ for f in sorted(glob.glob(work + "/ans/*.jsonl")):
                         "status": "no_holding" if a.get("no_holding") else "ok", "input": m["input"], "headnotes": hs}
         except Exception as e:
             bad["%s %s" % (type(e).__name__, str(e)[:30])] += 1
+            retry.append(str(a["id"]) if isinstance(a, dict) else "")
+with open(work + "/retry.ids", "w") as fh:
+    fh.write("\n".join(x for x in retry if x))
 if new:
     tmp = work + "/new.jsonl"
     with open(tmp, "w") as fh:
