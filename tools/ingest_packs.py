@@ -42,7 +42,7 @@ for f in sorted(glob.glob(work + "/ans/*.jsonl")):
                 if y not in ok:
                     y = next((i for i in range(y - 1, y - 3, -1) if i in ok), y)
                 assert x in ok and y in ok and x <= y, "paragraph"
-                assert h["text"].strip() and len(h["text"].split()) <= 80, "text"
+                assert 6 <= len(h["text"].split()) <= 80, "text"
                 hs.append({"text": h["text"].strip(), "concept_slugs": s, "first_paragraph": x, "last_paragraph": y,
                            "anchors": {"first": m["anchors"][str(x)], "last": m["anchors"][str(y)]}})
             new[cid] = {"courtlistener_cluster_id": cid, "court_id": m["court_id"], "date_filed": m["date_filed"],
