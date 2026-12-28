@@ -31,11 +31,11 @@
   },
   "selection": "tools/select_decisions.py: Published decisions of ca1-ca11, cadc and cafc cited at least twice, most cited first, skipping every cluster any earlier run holds or lists and duplicate copies of one decision. Also skips every decision in exclude/*.jsonl (already headnoted or requested in Starfield's production database).",
   "counts": {
-    "records": 5211,
-    "headnotes": 17733,
+    "records": 5413,
+    "headnotes": 18436,
     "by_status": {
       "no_holding": 2,
-      "ok": 5209
+      "ok": 5411
     }
   },
   "compare_with": [
