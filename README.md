@@ -87,7 +87,7 @@ Each line of `records/<court_id>/<yyyy>.jsonl`, in full in
 | [headnotes--2026-12-19--scotus-sonnet-agents](runs/headnotes--2026-12-19--scotus-sonnet-agents/run.json) | 23,097 | 51,332 | in progress | Supreme Court decisions, most cited first, by Sonnet 5.5 subagents with the verbatim headnotes-v2 prompt and its 681-slug taxonomy (`taxonomies/headnotes-v2.txt`, verified). Read its caveats. |
 | [headnotes--2026-12-24--cloud-sonnet-circuits](runs/headnotes--2026-12-24--cloud-sonnet-circuits/run.json) | 7,211 | 24,700 | in progress | Published circuit decisions not in the earlier runs, most cited first, by Sonnet subagents from CourtListener bulk data, with the headnotes-circuits instructions and verified slugs. |
 | [headnotes--2026-12-28--cloud-circuits-packs](runs/headnotes--2026-12-28--cloud-circuits-packs/run.json) | 5,006 | 19,639 | complete | Published circuit decisions past the first 15,000 of the most-cited queue, written from CourtListener bulk data by subagents that each read one pack of many decisions; headnotes-circuits-v3 instructions with a shortened taxonomy outline, verified slugs. |
-| [headnotes--2026-12-31--cloud-circuits-packs](runs/headnotes--2026-12-31--cloud-circuits-packs/run.json) | 359 | 1,335 | in progress | Published circuit decisions the 2026-12-28 pack run selected and did not write, then decisions further down the same most-cited queue; same method, prompt and taxonomy as that run. |
+| [headnotes--2026-12-31--cloud-circuits-packs](runs/headnotes--2026-12-31--cloud-circuits-packs/run.json) | 639 | 2,389 | in progress | Published circuit decisions the 2026-12-28 pack run selected and did not write, then decisions further down the same most-cited queue; same method, prompt and taxonomy as that run. |
 
 ## Adding a run
 
