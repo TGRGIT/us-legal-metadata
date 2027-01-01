@@ -2,7 +2,7 @@
   "run_id": "headnotes--2026-12-31--cloud-circuits-packs",
   "kind": "headnotes",
   "record_schema": "schemas/headnotes.record.v1.schema.json",
-  "status": "in_progress",
+  "status": "complete",
   "created": "2026-12-31",
   "description": "Published circuit decisions the 2026-12-28 pack run selected and did not write, then decisions further down the same most-cited queue; same method, prompt and taxonomy as that run.",
   "producer": {
@@ -28,7 +28,7 @@
     "max_input_bytes": 48000,
     "truncation": "A trimmed text over 48,000 bytes keeps whole paragraphs from the first 36,000 and last 12,000 bytes; the request says which were left out."
   },
-  "selection": "First the 994 decisions of headnotes--2026-12-28--cloud-circuits-packs' selection (ranks 15,001 to 21,000) that run did not write; then a fresh tools/select_decisions.py list made on 2026-12-31, continuing past rank 21,000 with its first 15,000 left to headnotes--2026-12-24--cloud-sonnet-circuits. Taken in the order texts arrived from the bulk file, packed by tools/pack_requests.py. selection.jsonl lists every decision taken, with its rank. Same filters: Published decisions of ca1-ca11, cadc and cafc cited at least twice, no cluster any run or exclude/*.jsonl holds, no duplicate copies.",
+  "selection": "First the 994 decisions of headnotes--2026-12-28--cloud-circuits-packs' selection (ranks 15,001 to 21,000) that run did not write; then a fresh tools/select_decisions.py list made on 2026-12-31, continuing past rank 21,000 with its first 15,000 left to headnotes--2026-12-24--cloud-sonnet-circuits. Taken in the order texts arrived from the bulk file, packed by tools/pack_requests.py. selection.jsonl lists every decision taken, with its rank. Same filters: Published decisions of ca1-ca11, cadc and cafc cited at least twice, no cluster any run or exclude/*.jsonl holds, no duplicate copies. 754 of the decisions written come from the first group and 283 from the second. Writing stopped when the account's usage ran out; the rest of both lists was not written and stays in the queue.",
   "counts": {
     "records": 1037,
     "headnotes": 3902,
@@ -46,6 +46,9 @@
     "The instructions are those of headnotes-circuits-v2, reworded for many decisions in one file and a plain-text answer; the taxonomy is the same 681 slugs as an indented outline without repeated paths.",
     "Separate opinions are cut where their heading was recognised; where it was not, the prompt tells the writer to ignore them.",
     "Where a cited paragraph held only citations and was removed by trimming, the number was moved to the nearest kept paragraph within two.",
-    "The headnotes are machine-written paraphrases and are not authoritative; check the opinion."
-  ]
+    "The headnotes are machine-written paraphrases and are not authoritative; check the opinion.",
+    "Each writer saw about 14 decisions at once, so a headnote could in principle borrow from a neighbour. A script compared the names and numbers in all 3,902 headnotes with their own decision's text: 8 used one the text lacks, and all 8 read as ordinary full names of rules, acts, courts or constitutional provisions, not borrowed facts.",
+    "The headnotes of about 11 decisions were compared by hand with the opening text of the paragraphs they cite; no wrong holding or paragraph number was found."
+  ],
+  "completed": "2026-12-31"
 }
